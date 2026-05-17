@@ -67,3 +67,4 @@ const AppLayout = ({ children, title }) => {
 
 export default AppLayout;
 
+
